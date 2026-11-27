@@ -31,7 +31,12 @@ Aplicativo híbrido mobile-first em que qualquer aluno ou funcionário abre um *
 2. **Lista de Pendências** — feed dos chamados (CRUD): status, foto anexada, marcar resolvido e excluir.
 3. **Abrir Chamado com Foto** — sala/bloco, descrição e captura da foto pela câmera nativa.
 
-Fluxo: `Login → Lista de Pendências → Abrir Chamado com Foto → Lista de Pendências`
+```
+┌──────────┐  entrar   ┌────────────────────┐  + Novo chamado  ┌──────────────────────────┐
+│ 01 Login │ ────────► │ 02 Lista Pendências│ ───────────────► │ 03 Abrir Chamado + Foto  │
+│ /Cadastro│ ◄──────── │ (CRUD)             │ ◄─────────────── │ (@capacitor/camera)      │
+└──────────┘   sair    └────────────────────┘   enviar/cancelar└──────────────────────────┘
+```
 
 ## 6. Modelagem Supabase
 
@@ -60,11 +65,12 @@ Sem o `.env`, o app roda em modo protótipo com dados fictícios.
 
 ### Build mobile (Capacitor)
 
+A plataforma Android já está adicionada (pasta `android/`, com a permissão de câmera no manifest).
+
 ```bash
 npm run build
-npx cap add android
 npx cap sync
-npx cap open android
+npx cap open android   # abre no Android Studio
 ```
 
 ## 8. Repositório
