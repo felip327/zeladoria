@@ -67,6 +67,11 @@ Sem o `.env`, o app roda em modo protótipo com dados fictícios.
 
 A plataforma Android já está adicionada (pasta `android/`, com a permissão de câmera no manifest).
 
+<img width="772" height="1600" alt="81719" src="https://github.com/user-attachments/assets/6c3c1745-65fa-4f8e-a9af-e3ed46b45822" />
+<img width="773" height="1600" alt="81721" src="https://github.com/user-attachments/assets/1bc3c7d4-ee99-4fe5-a27e-fc86c5fd18fd" />
+<img width="773" height="1600" alt="81723" src="https://github.com/user-attachments/assets/8644917e-5db9-4a93-87ac-20d249f2c423" />
+
+
 ```bash
 npm run build
 npx cap sync
